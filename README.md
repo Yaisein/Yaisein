@@ -89,4 +89,4 @@ También he aplicado desarrollo guiado por pruebas (TDD), refactorización, UML 
 
 ![Katsumi recorriendo mis contribuciones de GitHub](./assets/katsumi-contributions.gif)
 
-*Ella es Katsumi, es la mascota de mi asistente personal virtual (aún en fases de desarrollo), esta es su versión pixel art.*
+*Ella es Katsumi, es la mascota de mi asistente personal virtual (aún en fase de desarrollo), esta es su versión pixel art.*
