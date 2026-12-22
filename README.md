@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola! Soy Jorge Oviedo 👋</h1><p align="center">
+<h1 align="center">¡Hola! Mi nombre es Jorge Oviedo</h1><p align="center">
   <strong>Software Engineering Student · Escuela Politécnica Nacional (EPN)</strong><br>
   Quito, Ecuador · Abierto a oportunidades de pasantía
 </p>Sobre mí
