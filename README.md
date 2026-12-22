@@ -8,9 +8,9 @@
 
 ## Sobre mí
 
-Soy estudiante de sexto semestre de Ingeniería de Software en la Escuela Politécnica Nacional. Me gusta aprender de forma autónoma, trabajar en equipo y buscar soluciones a problemas mediante la tecnología.
+Soy estudiante de sexto semestre de Ingeniería de Software en la Escuela Politécnica Nacional. Me gusta aprender de forma autónoma lo que llama mi atención, trabajar en equipo, buscar soluciones y averiguar como funcionan las cosas.
 
-He participado en proyectos académicos de desarrollo web, calidad de software e inteligencia artificial. Me interesa seguir explorando distintas áreas de la ingeniería de software y aplicar mis conocimientos en proyectos profesionales.
+He participado en proyectos académicos junto a mis compañeros sobre desarrollo web, calidad de software e inteligencia artificial y mucho más. Me interesa seguir explorando distintas áreas de la ingeniería de software y aplicar mis conocimientos en proyectos profesionales.
 
 ## Tecnologías y herramientas
 
@@ -88,4 +88,4 @@ También he aplicado desarrollo guiado por pruebas (TDD), refactorización, UML 
 
 ![Katsumi recorriendo mis contribuciones de GitHub](./assets/katsumi-contributions.gif)
 
-*Katsumi, mi asistente virtual, en versión pixel art.*
+*Ella es Katsumi, es la mascota de mi asistente personal virtual (aún en fases de desarrollo), esta es su versión pixel art.*
