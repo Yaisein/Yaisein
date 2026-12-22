@@ -1,7 +1,8 @@
 ![Jorge Oviedo — Estudiante de Ingeniería de Software](./banner.gif)
 
 <p align="center">
-  <strong>Software Engineering Student · National School Polytechnic (Escuela Politécnica Nacional)</strong><br>
+  <strong>Software Engineering Student<br>
+    National School Polytechnic (Escuela Politécnica Nacional)</strong><br>
   Quito, Ecuador<br>
   · Abierto a oportunidades de pasantía
 </p>
