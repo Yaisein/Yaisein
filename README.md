@@ -2,7 +2,8 @@
 
 <p align="center">
   <strong>Software Engineering Student · Escuela Politécnica Nacional (EPN)</strong><br>
-  Quito, Ecuador · Abierto a oportunidades de pasantía
+  Quito, Ecuador
+  · Abierto a oportunidades de pasantía
 </p>
 
 ## Sobre mí
